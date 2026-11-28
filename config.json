@@ -266,7 +266,7 @@
   "abAds": {
     "on": 0
   },
-  "firstLevel": 1,
+  "firstLevel": 0,
   "noAdsNudgeHours": 24,
   "homeAfter": 10,
   "homeFrom": 0,
