@@ -351,5 +351,6 @@
     "after": 3
   },
   "recipeOn": 0,
-  "onlineOnly": 1
+  "onlineOnly": 1,
+  "solveCard": 0
 }
