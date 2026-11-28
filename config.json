@@ -347,7 +347,7 @@
   "restartHours": 4,
   "qvFrom": 30,
   "rwGift": {
-    "on": 1,
+    "on": 0,
     "after": 3
   },
   "recipeOn": 0,
