@@ -229,3 +229,6 @@ lijit.com, 550620, RESELLER, fafdf38b16bf6b2b
 lijit.com, 550620-eb, DIRECT, fafdf38b16bf6b2b
 smartadserver.com, 4926, RESELLER, 060d053dcf45cbf3
 voisetech.com, 1127, RESELLER, 9009ef0379162448
+
+# OpenX (from OpenX onboarding email, Nov 28 2026)
+openx.com, 671249048, DIRECT, 6a698e2ec38604c6
