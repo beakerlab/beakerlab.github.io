@@ -44,7 +44,7 @@
     "beaker": 200
   },
   "coinEarn": {
-    "level": 30,
+    "level": 15,
     "daily": 10,
     "weekly": 25,
     "challenge": 10,
@@ -52,7 +52,7 @@
     "invite": 500,
     "video": 75,
     "videosPerDay": 5,
-    "welcome": 500
+    "welcome": 300
   },
   "login": {
     "fromLevel": 1,
