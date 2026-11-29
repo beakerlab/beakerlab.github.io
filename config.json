@@ -295,12 +295,17 @@
   "stirStreak": 10,
   "restartPay": 1,
   "winTarget": {
-    "min": 0,
-    "minHard": 0,
+    "min": -1,
+    "minHard": -1,
     "max": 1,
-    "super": 50,
-    "superNoVid": 20,
-    "on": 0
+    "super": 80,
+    "superNoVid": 40,
+    "on": 1,
+    "easy": 95,
+    "normal": 90,
+    "hard": 85,
+    "hardNoVid": 60,
+    "band": 5
   },
   "trialEventEvery": 1,
   "trialFrom": 15,
