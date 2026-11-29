@@ -14,7 +14,7 @@
     "sMin": 4,
     "sStep": 5,
     "sEarly": 0,
-    "sNorm": -2,
+    "sNorm": -1,
     "sNormFrom": 16
   },
   "rating": {
