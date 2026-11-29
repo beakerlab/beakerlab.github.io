@@ -11,9 +11,11 @@
     "sHard": -5,
     "sSuper": -5,
     "sStart": 6,
-    "sMin": 3,
+    "sMin": 4,
     "sStep": 5,
-    "sEarly": 0
+    "sEarly": 0,
+    "sNorm": -2,
+    "sNormFrom": 16
   },
   "rating": {
     "atLevel": 7,
