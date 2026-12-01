@@ -364,5 +364,8 @@
   "dsAdFrom": 4,
   "l1Ab": 0,
   "tryOn2": 1,
-  "shSupAfter": 3
+  "shSupAfter": 3,
+  "spareT": {
+    "n1": 8
+  }
 }
