@@ -366,6 +366,7 @@
   "tryOn2": 1,
   "shSupAfter": 3,
   "spareT": {
-    "n1": 8
+    "n1": 8,
+    "n2": 7
   }
 }
