@@ -36,7 +36,7 @@
   "extraMovesPerAd": 5,
   "undosPerAd": 3,
   "hintsPerAd": 3,
-  "tryHours": 2,
+  "tryHours": 1,
   "coinCost": {
     "hint": 30,
     "undo": 20,
