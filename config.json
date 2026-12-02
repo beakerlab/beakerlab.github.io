@@ -331,7 +331,7 @@
   "noAdsPop": {
     "from": 15
   },
-  "restartFree": 1,
+  "restartFree": 0,
   "restartStart": 0,
   "restartEarn": 0,
   "winCardFrom": 1,
@@ -350,7 +350,7 @@
   "oomPack": 0,
   "movesBucks": 1,
   "restartBucks": 0,
-  "restartDay": 3,
+  "restartDay": 0,
   "qvOn": 1,
   "restartHours": 4,
   "qvFrom": 30,
