@@ -368,7 +368,8 @@
   "spareT": {
     "n1": 8,
     "n2": 7,
-    "n3": 2
+    "n3": 2,
+    "h3": 1
   },
   "dsCycleFrom": 10,
   "backGift": {
