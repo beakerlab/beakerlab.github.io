@@ -60,7 +60,7 @@
   "login": {
     "fromLevel": 1,
     "remindHour": 18,
-    "day2": 100
+    "day2": 250
   },
   "piggyCfg": {
     "perWin": 30,
