@@ -373,5 +373,6 @@
   "dsCycleFrom": 10,
   "backGift": {
     "on": 1
-  }
+  },
+  "restartFrom": 7
 }
