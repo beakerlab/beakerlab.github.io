@@ -367,7 +367,8 @@
   "shSupAfter": 3,
   "spareT": {
     "n1": 8,
-    "n2": 7
+    "n2": 7,
+    "n3": 2
   },
   "dsCycleFrom": 10
 }
