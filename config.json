@@ -439,8 +439,23 @@
         "add": 0,
         "floor": 0,
         "tuner": 0
+      },
+      {
+        "id": "h3v",
+        "from": 26,
+        "kind": [
+          "hard"
+        ],
+        "every": 3,
+        "at": 0,
+        "spare": 0,
+        "add": -1,
+        "floor": -1
       }
     ],
     "lv": {}
+  },
+  "plusRamp": {
+    "from": 26
   }
 }
