@@ -451,6 +451,17 @@
         "spare": 0,
         "add": -1,
         "floor": -1
+      },
+      {
+        "id": "glow13",
+        "from": 1,
+        "to": 3,
+        "set": {
+          "dsGlowUntil": 1,
+          "dsGlowIdleUntil": 3,
+          "dsGlowIdleSec": 3,
+          "dsFirstGlow": 1
+        }
       }
     ],
     "lv": {}
