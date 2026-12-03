@@ -376,7 +376,7 @@
     "on": 1
   },
   "restartFrom": 7,
-  "welcomePlay": 0,
+  "welcomePlay": 1,
   "tune": {
     "on": 1,
     "rules": [
