@@ -469,5 +469,8 @@
   "plusRamp": {
     "from": 26
   },
-  "dblMult": 3
+  "dblMult": 3,
+  "allOpen": {
+    "on": 0
+  }
 }
