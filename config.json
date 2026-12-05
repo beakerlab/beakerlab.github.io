@@ -682,5 +682,10 @@
   "checkin": {
     "n2": 100,
     "packBucks": 200
-  }
+  },
+  "labEventBucks": [
+    10,
+    20,
+    50
+  ]
 }
