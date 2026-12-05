@@ -40,27 +40,31 @@
   "coinCost": {
     "hint": 30,
     "undo": 20,
-    "moves": 1500,
+    "moves": 500,
     "fix": 60,
     "skip": 500,
     "streak": 150,
-    "beaker": 200
+    "beaker": 200,
+    "movesNext": 1000
   },
   "coinEarn": {
-    "level": 10,
+    "level": 4,
     "daily": 10,
     "weekly": 25,
     "challenge": 10,
     "team": 50,
     "invite": 500,
-    "video": 75,
+    "video": 100,
     "videosPerDay": 5,
     "welcome": 100
   },
   "login": {
     "fromLevel": 1,
     "remindHour": 18,
-    "day2": 100
+    "day2": 20,
+    "day1": 5,
+    "day4": 20,
+    "day6": 40
   },
   "piggyCfg": {
     "perWin": 30,
@@ -280,8 +284,8 @@
     "every": 8,
     "jitter": 2,
     "firstAt": 20,
-    "reward": 60,
-    "max": 90
+    "reward": 20,
+    "max": 30
   },
   "spinPop": 1,
   "rush": {
@@ -289,7 +293,7 @@
     "clean": 2,
     "max": 120
   },
-  "picReward": 90,
+  "picReward": 30,
   "quietUntil": 6,
   "restartTaps": 2,
   "stirStreak": 10,
@@ -377,7 +381,8 @@
   },
   "dsCycleFrom": 10,
   "backGift": {
-    "on": 1
+    "on": 1,
+    "bucks": 50
   },
   "restartFrom": 7,
   "welcomePlay": 1,
@@ -656,6 +661,26 @@
     "on": 1
   },
   "burst": {
-    "pay": 50
+    "pay": 15
+  },
+  "spin": {
+    "n1": 5,
+    "n3": 10,
+    "n5": 25,
+    "n7": 20
+  },
+  "streakPz": {
+    "n1": 15,
+    "n4": 15,
+    "n6": 25,
+    "b7": 75,
+    "packBucks": 100
+  },
+  "shareReward": {
+    "bucks": 100
+  },
+  "checkin": {
+    "n2": 100,
+    "packBucks": 200
   }
 }
