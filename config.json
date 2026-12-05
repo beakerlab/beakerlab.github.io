@@ -435,10 +435,19 @@
         "kind": [
           "hard"
         ],
-        "spare": 2,
+        "spare": 1,
         "add": 0,
         "floor": 0,
         "tuner": 0
+      },
+      {
+        "id": "h1",
+        "from": 26,
+        "kind": [
+          "hard"
+        ],
+        "add": -1,
+        "floor": -1
       },
       {
         "id": "h3v",
@@ -449,8 +458,8 @@
         "every": 3,
         "at": 0,
         "spare": 0,
-        "add": -1,
-        "floor": -1
+        "add": -2,
+        "floor": -2
       },
       {
         "id": "glow13",
