@@ -47,7 +47,7 @@
     "beaker": 200
   },
   "coinEarn": {
-    "level": 15,
+    "level": 10,
     "daily": 10,
     "weekly": 25,
     "challenge": 10,
@@ -55,12 +55,12 @@
     "invite": 500,
     "video": 75,
     "videosPerDay": 5,
-    "welcome": 300
+    "welcome": 100
   },
   "login": {
     "fromLevel": 1,
     "remindHour": 18,
-    "day2": 250
+    "day2": 100
   },
   "piggyCfg": {
     "perWin": 30,
@@ -678,5 +678,8 @@
   },
   "diffAb": {
     "on": 1
+  },
+  "burst": {
+    "pay": 50
   }
 }
