@@ -23,7 +23,7 @@
     "stars": 3,
     "gapDays": 30
   },
-  "interstitialFromLevel": 6,
+  "interstitialFromLevel": 1,
   "interstitialEvery": 1,
   "interstitialEvery30": 1,
   "interstitialMinSeconds": 0,
@@ -365,7 +365,7 @@
   "recipeOn": 0,
   "onlineOnly": 0,
   "solveCard": 0,
-  "dsAdFrom": 6,
+  "dsAdFrom": 1,
   "l1Ab": 0,
   "tryOn2": 1,
   "shSupAfter": 3,
