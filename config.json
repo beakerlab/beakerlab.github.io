@@ -23,10 +23,10 @@
     "stars": 3,
     "gapDays": 30
   },
-  "interstitialFromLevel": 6,
+  "interstitialFromLevel": 5,
   "interstitialEvery": 1,
   "interstitialEvery30": 1,
-  "interstitialMinSeconds": 30,
+  "interstitialMinSeconds": 0,
   "rewardedOffers": {
     "outOfMoves": 1,
     "doubleCoins": 1
