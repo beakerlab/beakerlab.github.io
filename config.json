@@ -351,7 +351,7 @@
   "dblL3": 0,
   "dsPalTipAt": 5,
   "trickyPack": 0,
-  "oomPack": 0,
+  "oomPack": 1,
   "movesBucks": 1,
   "restartBucks": 0,
   "restartDay": 0,
@@ -687,5 +687,7 @@
     10,
     20,
     50
-  ]
+  ],
+  "firstNoVid": 0,
+  "starterPop": 1
 }
