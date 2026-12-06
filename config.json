@@ -715,5 +715,15 @@
   "firstNoVid": 0,
   "starterPop": 1,
   "afterVidSec": 0,
-  "updMin": 10604
+  "updMin": 10604,
+  "coinCap": {
+    "id": "dec-2026-1",
+    "max": 1000,
+    "maxLevel": 20
+  },
+  "coinCut": {
+    "id": "dec-2026-1",
+    "pct": 40,
+    "minLevel": 20
+  }
 }
