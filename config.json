@@ -23,10 +23,10 @@
     "stars": 3,
     "gapDays": 30
   },
-  "interstitialFromLevel": 5,
+  "interstitialFromLevel": 6,
   "interstitialEvery": 1,
   "interstitialEvery30": 1,
-  "interstitialMinSeconds": 0,
+  "interstitialMinSeconds": 30,
   "rewardedOffers": {
     "outOfMoves": 1,
     "doubleCoins": 1
@@ -365,7 +365,7 @@
   "recipeOn": 0,
   "onlineOnly": 0,
   "solveCard": 0,
-  "dsAdFrom": 5,
+  "dsAdFrom": 6,
   "l1Ab": 0,
   "tryOn2": 1,
   "shSupAfter": 3,
