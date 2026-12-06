@@ -713,5 +713,6 @@
     50
   ],
   "firstNoVid": 0,
-  "starterPop": 1
+  "starterPop": 1,
+  "afterVidSec": 0
 }
