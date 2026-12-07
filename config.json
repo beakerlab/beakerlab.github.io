@@ -24,8 +24,8 @@
     "gapDays": 30
   },
   "interstitialFromLevel": 1,
-  "interstitialEvery": 1,
-  "interstitialEvery30": 1,
+  "interstitialEvery": 3,
+  "interstitialEvery30": 3,
   "interstitialMinSeconds": 0,
   "rewardedOffers": {
     "outOfMoves": 1,
