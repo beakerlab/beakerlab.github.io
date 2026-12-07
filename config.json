@@ -717,12 +717,12 @@
   "afterVidSec": 0,
   "updMin": 10606,
   "coinCap": {
-    "id": "dec-2026-1",
+    "id": "dec-2026-2",
     "max": 1000,
-    "maxLevel": 20
+    "maxLevel": 0
   },
   "coinCut": {
-    "id": "dec-2026-1",
+    "id": "",
     "pct": 40,
     "minLevel": 20
   }
