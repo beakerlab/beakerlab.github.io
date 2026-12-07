@@ -40,12 +40,12 @@
   "coinCost": {
     "hint": 30,
     "undo": 20,
-    "moves": 500,
+    "moves": 1500,
     "fix": 60,
     "skip": 500,
     "streak": 150,
     "beaker": 200,
-    "movesNext": 1000
+    "movesNext": 3000
   },
   "coinEarn": {
     "level": 4,
