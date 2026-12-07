@@ -497,8 +497,8 @@
           "super"
         ],
         "spare": 0,
-        "add": -1,
-        "floor": -1
+        "add": -2,
+        "floor": -2
       },
       {
         "id": "sh4",
@@ -508,8 +508,8 @@
           "super"
         ],
         "spare": 0,
-        "add": -2,
-        "floor": -2
+        "add": -3,
+        "floor": -3
       },
       {
         "id": "sh5",
@@ -518,8 +518,8 @@
           "super"
         ],
         "spare": 0,
-        "add": -3,
-        "floor": -3
+        "add": -4,
+        "floor": -4
       },
       {
         "id": "e25s",
@@ -528,7 +528,7 @@
         "kind": [
           "super"
         ],
-        "spare": 1,
+        "spare": 0,
         "add": 0,
         "floor": 0,
         "tuner": 0
@@ -540,10 +540,19 @@
         "kind": [
           "hard"
         ],
-        "spare": 2,
+        "spare": 1,
         "add": 0,
         "floor": 0,
         "tuner": 0
+      },
+      {
+        "id": "h1",
+        "from": 26,
+        "kind": [
+          "hard"
+        ],
+        "add": -1,
+        "floor": -1
       },
       {
         "id": "h3v",
@@ -554,8 +563,8 @@
         "every": 3,
         "at": 0,
         "spare": 0,
-        "add": -1,
-        "floor": -1
+        "add": -2,
+        "floor": -2
       },
       {
         "id": "glow13",
@@ -726,5 +735,13 @@
     "pct": 40,
     "minLevel": 20
   },
-  "houseAt": 1
+  "houseAt": 1,
+  "abGroups": {
+    "aOn": 0,
+    "aPct": 20,
+    "bOn": 1,
+    "bPct": 50,
+    "cOn": 1,
+    "cPct": 50
+  }
 }
