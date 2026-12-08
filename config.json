@@ -370,8 +370,8 @@
   "tryOn2": 1,
   "shSupAfter": 3,
   "spareT": {
-    "n1": 3,
-    "n2": 3,
+    "n1": 8,
+    "n2": 7,
     "n3": 2,
     "h3": 1,
     "s1": 2,
@@ -384,7 +384,7 @@
     "on": 1,
     "bucks": 50
   },
-  "restartFrom": 4,
+  "restartFrom": 7,
   "welcomePlay": 1,
   "tune": {
     "on": 1,
@@ -467,14 +467,6 @@
           "dsGlowIdleSec": 3,
           "dsFirstGlow": 1
         }
-      },
-      {
-        "id": "vid30",
-        "from": 8,
-        "spare": 0,
-        "add": -1,
-        "floor": -1,
-        "tuner": 0
       }
     ],
     "lv": {
@@ -574,14 +566,6 @@
           "dsGlowIdleSec": 3,
           "dsFirstGlow": 1
         }
-      },
-      {
-        "id": "vid30",
-        "from": 8,
-        "spare": 0,
-        "add": -1,
-        "floor": -1,
-        "tuner": 0
       }
     ],
     "lv": {
