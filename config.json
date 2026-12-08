@@ -48,7 +48,7 @@
     "movesNext": 1000
   },
   "coinEarn": {
-    "level": 4,
+    "level": 40,
     "daily": 10,
     "weekly": 25,
     "challenge": 10,
