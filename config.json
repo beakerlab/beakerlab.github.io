@@ -56,12 +56,12 @@
     "invite": 500,
     "video": 100,
     "videosPerDay": 5,
-    "welcome": 100
+    "welcome": 300
   },
   "login": {
     "fromLevel": 1,
     "remindHour": 18,
-    "day2": 20,
+    "day2": 250,
     "day1": 5,
     "day4": 20,
     "day6": 40
@@ -284,8 +284,8 @@
     "every": 8,
     "jitter": 2,
     "firstAt": 20,
-    "reward": 20,
-    "max": 30
+    "reward": 60,
+    "max": 90
   },
   "spinPop": 1,
   "rush": {
@@ -293,7 +293,7 @@
     "clean": 2,
     "max": 120
   },
-  "picReward": 30,
+  "picReward": 90,
   "quietUntil": 6,
   "restartTaps": 2,
   "stirStreak": 10,
@@ -351,7 +351,7 @@
   "dblL3": 0,
   "dsPalTipAt": 5,
   "trickyPack": 0,
-  "oomPack": 1,
+  "oomPack": 0,
   "movesBucks": 1,
   "restartBucks": 0,
   "restartDay": 0,
@@ -718,7 +718,7 @@
     50
   ],
   "firstNoVid": 0,
-  "starterPop": 1,
+  "starterPop": 0,
   "afterVidSec": 120,
   "updMin": 10606,
   "coinCap": {
