@@ -26,7 +26,7 @@
   "interstitialFromLevel": 5,
   "interstitialEvery": 3,
   "interstitialEvery30": 3,
-  "interstitialMinSeconds": 180,
+  "interstitialMinSeconds": 90,
   "rewardedOffers": {
     "outOfMoves": 1,
     "doubleCoins": 1
@@ -719,7 +719,7 @@
   ],
   "firstNoVid": 0,
   "starterPop": 0,
-  "afterVidSec": 120,
+  "afterVidSec": 60,
   "updMin": 10606,
   "coinCap": {
     "id": "",
