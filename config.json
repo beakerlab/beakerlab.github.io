@@ -486,7 +486,14 @@
         "tuner": 0
       }
     ],
-    "lv": {}
+    "lv": {
+      "7": {
+        "add": 2
+      },
+      "12": {
+        "add": 1
+      }
+    }
   },
   "plusRamp": {
     "from": 26
@@ -595,7 +602,14 @@
         "tuner": 0
       }
     ],
-    "lv": {}
+    "lv": {
+      "7": {
+        "add": 2
+      },
+      "12": {
+        "add": 1
+      }
+    }
   },
   "tuneB": {
     "on": 1,
@@ -697,7 +711,14 @@
         "tuner": 0
       }
     ],
-    "lv": {}
+    "lv": {
+      "7": {
+        "add": 2
+      },
+      "12": {
+        "add": 1
+      }
+    }
   },
   "diffAb": {
     "on": 1
@@ -752,5 +773,114 @@
     "bPct": 50,
     "cOn": 1,
     "cPct": 50
+  },
+  "tuneC": {
+    "on": 1,
+    "rules": [
+      {
+        "id": "sh3",
+        "from": 1,
+        "to": 49,
+        "kind": [
+          "super"
+        ],
+        "spare": 0,
+        "add": -2,
+        "floor": -2
+      },
+      {
+        "id": "sh4",
+        "from": 50,
+        "to": 99,
+        "kind": [
+          "super"
+        ],
+        "spare": 0,
+        "add": -3,
+        "floor": -3
+      },
+      {
+        "id": "sh5",
+        "from": 100,
+        "kind": [
+          "super"
+        ],
+        "spare": 0,
+        "add": -4,
+        "floor": -4
+      },
+      {
+        "id": "e25s",
+        "from": 1,
+        "to": 25,
+        "kind": [
+          "super"
+        ],
+        "spare": 0,
+        "add": 0,
+        "floor": 0,
+        "tuner": 0
+      },
+      {
+        "id": "e25h",
+        "from": 1,
+        "to": 25,
+        "kind": [
+          "hard"
+        ],
+        "spare": 1,
+        "add": 0,
+        "floor": 0,
+        "tuner": 0
+      },
+      {
+        "id": "h1",
+        "from": 26,
+        "kind": [
+          "hard"
+        ],
+        "add": -1,
+        "floor": -1
+      },
+      {
+        "id": "h3v",
+        "from": 26,
+        "kind": [
+          "hard"
+        ],
+        "every": 3,
+        "at": 0,
+        "spare": 0,
+        "add": -2,
+        "floor": -2
+      },
+      {
+        "id": "glow13",
+        "from": 1,
+        "to": 3,
+        "set": {
+          "dsGlowUntil": 1,
+          "dsGlowIdleUntil": 3,
+          "dsGlowIdleSec": 3,
+          "dsFirstGlow": 1
+        }
+      },
+      {
+        "id": "vid30",
+        "from": 8,
+        "spare": 0,
+        "add": -1,
+        "floor": -1,
+        "tuner": 0
+      }
+    ],
+    "lv": {
+      "7": {
+        "add": 2
+      },
+      "12": {
+        "add": 1
+      }
+    }
   }
 }
