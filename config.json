@@ -23,10 +23,10 @@
     "stars": 3,
     "gapDays": 30
   },
-  "interstitialFromLevel": 6,
-  "interstitialEvery": 2,
-  "interstitialEvery30": 2,
-  "interstitialMinSeconds": 0,
+  "interstitialFromLevel": 5,
+  "interstitialEvery": 3,
+  "interstitialEvery30": 3,
+  "interstitialMinSeconds": 180,
   "rewardedOffers": {
     "outOfMoves": 1,
     "doubleCoins": 1
@@ -365,7 +365,7 @@
   "recipeOn": 0,
   "onlineOnly": 0,
   "solveCard": 0,
-  "dsAdFrom": 6,
+  "dsAdFrom": 5,
   "l1Ab": 0,
   "tryOn2": 1,
   "shSupAfter": 3,
@@ -719,7 +719,7 @@
   ],
   "firstNoVid": 0,
   "starterPop": 1,
-  "afterVidSec": 0,
+  "afterVidSec": 120,
   "updMin": 10606,
   "coinCap": {
     "id": "",
@@ -848,5 +848,6 @@
         "add": 1
       }
     }
-  }
+  },
+  "houseAd": 0
 }
