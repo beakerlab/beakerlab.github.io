@@ -233,3 +233,5 @@ voisetech.com, 1127, RESELLER, 9009ef0379162448
 # OpenX (from OpenX onboarding email, Nov 28 2026)
 openx.com, 671249048, DIRECT, 6a698e2ec38604c6
 facebook.com, 1448896260485494, DIRECT, c3e20eee3f780d68
+# BIGO Ads (bigossp.com app 12502495, Dec 9 2026)
+bigo.sg, 5ffi85214r, DIRECT
