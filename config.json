@@ -857,5 +857,6 @@
     }
   },
   "houseAd": 0,
-  "recipeFrom": 15
+  "recipeFrom": 15,
+  "adBeforeCard": 0
 }
