@@ -742,7 +742,9 @@
     "bOn": 1,
     "bPct": 50,
     "cOn": 1,
-    "cPct": 50
+    "cPct": 50,
+    "dOn": 1,
+    "dPct": 100
   },
   "tuneC": {
     "on": 1,
