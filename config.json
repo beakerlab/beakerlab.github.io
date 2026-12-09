@@ -281,9 +281,13 @@
   "remindFrom": 1,
   "speed": {
     "first": 5,
-    "every": 8,
-    "jitter": 2,
-    "firstAt": 20,
+    "every": 4,
+    "jitter": 1,
+    "firstAt": 6,
+    "gapMin": 3,
+    "gapMax": 6,
+    "early": 5,
+    "earlyBy": 19,
     "reward": 60,
     "max": 90
   },
