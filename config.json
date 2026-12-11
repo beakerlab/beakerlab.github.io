@@ -25,9 +25,9 @@
     "gapDays": 30
   },
   "interstitialFromLevel": 10,
-  "interstitialEvery": 3,
-  "interstitialEvery30": 3,
-  "interstitialMinSeconds": 90,
+  "interstitialEvery": 4,
+  "interstitialEvery30": 4,
+  "interstitialMinSeconds": 180,
   "rewardedOffers": {
     "outOfMoves": 1,
     "doubleCoins": 1
