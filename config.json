@@ -276,7 +276,6 @@
   },
   "firstLevel": 0,
   "adTrade": 0,
-  "noAdsNudgeHours": 24,
   "homeAfter": 10,
   "homeFrom": 0,
   "legendAll": 0,
@@ -364,10 +363,6 @@
   "qvOn": 1,
   "restartHours": 4,
   "qvFrom": 30,
-  "rwGift": {
-    "on": 0,
-    "after": 3
-  },
   "recipeOn": 0,
   "onlineOnly": 0,
   "solveCard": 0,
