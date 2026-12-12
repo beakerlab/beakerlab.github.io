@@ -870,5 +870,8 @@
   },
   "houseAd": 0,
   "recipeFrom": 15,
-  "adBeforeCard": 0
+  "adBeforeCard": 0,
+  "rainbow": {
+    "on": 0
+  }
 }
