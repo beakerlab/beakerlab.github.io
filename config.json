@@ -884,5 +884,6 @@
     "l9": 0,
     "l10": 0
   },
-  "spinFrom": 6
+  "spinFrom": 5,
+  "shSpinAfter": 5
 }
