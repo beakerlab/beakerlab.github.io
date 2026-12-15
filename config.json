@@ -870,5 +870,18 @@
   },
   "houseAd": 0,
   "recipeFrom": 15,
-  "adBeforeCard": 0
+  "adBeforeCard": 0,
+  "winOff": {
+    "on": 1,
+    "l1": 1,
+    "l2": 1,
+    "l3": 1,
+    "l4": 0,
+    "l5": 0,
+    "l6": 0,
+    "l7": 0,
+    "l8": 0,
+    "l9": 0,
+    "l10": 0
+  }
 }
