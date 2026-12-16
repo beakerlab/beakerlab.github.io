@@ -885,5 +885,6 @@
     "l10": 0
   },
   "spinFrom": 5,
-  "shSpinAfter": 5
+  "shSpinAfter": 5,
+  "dailyPick": 1
 }
