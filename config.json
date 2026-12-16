@@ -886,5 +886,6 @@
   },
   "spinFrom": 5,
   "shSpinAfter": 5,
-  "dailyPick": 1
+  "dailyPick": 1,
+  "rwiOn": 0
 }
