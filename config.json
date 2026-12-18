@@ -892,5 +892,8 @@
   "welcomeSpin": 0,
   "rwOff": [
     "login_double"
-  ]
+  ],
+  "adTol": {
+    "on": 0
+  }
 }
