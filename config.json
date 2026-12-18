@@ -890,9 +890,6 @@
   "rwiOn": 0,
   "rwWaitSec": 6,
   "welcomeSpin": 0,
-  "rwOff": [
-    "login_double"
-  ],
   "adTol": {
     "on": 0
   }
