@@ -468,6 +468,12 @@
           "dsGlowIdleSec": 3,
           "dsFirstGlow": 1
         }
+      },
+      {
+        "id": "m1120",
+        "from": 11,
+        "to": 20,
+        "add": 2
       }
     ],
     "lv": {
@@ -475,11 +481,11 @@
         "add": 2
       },
       "12": {
-        "add": 3,
+        "add": 5,
         "as": "normal"
       },
       "14": {
-        "add": 3
+        "add": 5
       }
     }
   },
