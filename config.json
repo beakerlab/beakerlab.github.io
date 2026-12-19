@@ -911,5 +911,6 @@
   "superBadge": 1,
   "slideOom": 0,
   "buyNoInter": 0,
-  "mapFrom": 4
+  "mapFrom": 4,
+  "mapFirst": 1
 }
