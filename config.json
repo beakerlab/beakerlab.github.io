@@ -732,7 +732,7 @@
   ],
   "firstNoVid": 0,
   "starterPop": 0,
-  "afterVidSec": 0,
+  "afterVidSec": 180,
   "updMin": 0,
   "coinCap": {
     "id": "",
