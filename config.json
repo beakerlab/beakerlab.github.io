@@ -906,5 +906,6 @@
   "labBuild": {
     "ab": 0
   },
-  "superBadge": 1
+  "superBadge": 1,
+  "slideOom": 0
 }
