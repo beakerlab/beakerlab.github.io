@@ -316,7 +316,7 @@
     "hardNoVid": 60,
     "band": 5
   },
-  "trialEventEvery": 1,
+  "trialEventEvery": 5,
   "trialFrom": 15,
   "tutorial": {
     "forceUntil": 3,
