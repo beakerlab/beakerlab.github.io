@@ -775,6 +775,39 @@
         "add": -1,
         "floor": -1,
         "tuner": 0
+      },
+      {
+        "id": "novid10",
+        "from": 1,
+        "to": 10,
+        "set": {
+          "rwOff": [
+            "restart",
+            "out_of_moves",
+            "dead_end",
+            "extra_beaker",
+            "hint",
+            "undo",
+            "slide_moves",
+            "skip",
+            "bonus_skip",
+            "double_coins",
+            "double_coins_bonus",
+            "double_event",
+            "login_double",
+            "star3",
+            "coin_video",
+            "spin",
+            "toy",
+            "try_pack",
+            "offer_reward",
+            "super_solve",
+            "slide_solve",
+            "super_stir",
+            "streak_save",
+            "quiet_moves"
+          ]
+        }
       }
     ],
     "lv": {
