@@ -392,14 +392,14 @@
     "rules": [
       {
         "id": "sh3",
-        "from": 1,
+        "from": 26,
         "to": 49,
         "kind": [
           "super"
         ],
         "spare": 0,
-        "add": 0,
-        "floor": 0
+        "add": -5,
+        "floor": -5
       },
       {
         "id": "sh4",
@@ -409,8 +409,8 @@
           "super"
         ],
         "spare": 0,
-        "add": -1,
-        "floor": -1
+        "add": -6,
+        "floor": -6
       },
       {
         "id": "sh5",
@@ -419,8 +419,8 @@
           "super"
         ],
         "spare": 0,
-        "add": -2,
-        "floor": -2
+        "add": -7,
+        "floor": -7
       },
       {
         "id": "e25s",
