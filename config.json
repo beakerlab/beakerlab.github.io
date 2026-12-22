@@ -488,7 +488,6 @@
         "set": {
           "rwOff": [
             "restart",
-            "out_of_moves",
             "dead_end",
             "extra_beaker",
             "hint",
