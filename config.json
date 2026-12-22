@@ -939,5 +939,6 @@
   "mapFrom": 4,
   "mapFirst": 1,
   "remind2At": 10,
-  "updOn": 0
+  "updOn": 0,
+  "shSupBefore": 8
 }
