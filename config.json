@@ -938,5 +938,6 @@
   "buyNoInter": 0,
   "mapFrom": 4,
   "mapFirst": 1,
-  "remind2At": 10
+  "remind2At": 10,
+  "updOn": 0
 }
