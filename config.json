@@ -1069,5 +1069,6 @@
   "remind2At": 10,
   "updOn": 0,
   "shSupBefore": 8,
-  "homeStyle": 2
+  "homeStyle": 2,
+  "homeBgMove": 1
 }
