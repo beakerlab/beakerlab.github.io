@@ -1070,5 +1070,9 @@
   "updOn": 0,
   "shSupBefore": 8,
   "homeStyle": 2,
-  "homeBgMove": 1
+  "homeBgMove": 1,
+  "homeGrid": {
+    "on": 1,
+    "icons": 6
+  }
 }
