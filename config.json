@@ -1075,5 +1075,45 @@
     "on": 1,
     "icons": 6
   },
-  "adLeave": 0
+  "adLeave": 0,
+  "adGeo": {
+    "on": 1,
+    "by": {
+      "IN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "IQ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "IR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "JO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      }
+    }
+  }
 }
