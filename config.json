@@ -1074,5 +1074,6 @@
   "homeGrid": {
     "on": 1,
     "icons": 6
-  }
+  },
+  "adLeave": 0
 }
