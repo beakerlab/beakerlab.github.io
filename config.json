@@ -1156,6 +1156,20 @@
         "sec": 60,
         "afterVid": 60
       },
+      "AT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "AW": {
         "from": 5,
         "every": 2,
@@ -1324,6 +1338,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "CA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "CC": {
         "from": 5,
         "every": 2,
@@ -1387,6 +1408,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "CN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "CO": {
         "from": 5,
         "every": 2,
@@ -1436,6 +1464,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "CZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "DE": {
         "from": 5,
         "every": 2,
@@ -1472,6 +1507,13 @@
         "afterVid": 60
       },
       "DZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "EC": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -1555,7 +1597,21 @@
         "sec": 60,
         "afterVid": 60
       },
+      "FR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "GA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GB": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -1639,6 +1695,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "GR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "GS": {
         "from": 5,
         "every": 2,
@@ -1709,6 +1772,34 @@
         "sec": 60,
         "afterVid": 60
       },
+      "HU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ID": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "IE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "IL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "IM": {
         "from": 5,
         "every": 2,
@@ -1751,6 +1842,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "IT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "JE": {
         "from": 5,
         "every": 2,
@@ -1772,7 +1870,21 @@
         "sec": 60,
         "afterVid": 60
       },
+      "JP": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "KE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KG": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -1871,6 +1983,13 @@
         "afterVid": 60
       },
       "LK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LR": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -2115,6 +2234,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "NL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "NO": {
         "from": 5,
         "every": 2,
@@ -2143,6 +2269,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "NZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "OM": {
         "from": 5,
         "every": 2,
@@ -2151,6 +2284,13 @@
         "afterVid": 60
       },
       "PA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PE": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -2179,6 +2319,13 @@
         "afterVid": 60
       },
       "PK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PL": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -2234,6 +2381,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "QA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "RE": {
         "from": 5,
         "every": 2,
@@ -2269,6 +2423,13 @@
         "sec": 60,
         "afterVid": 60
       },
+      "SA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "SB": {
         "from": 5,
         "every": 2,
@@ -2291,6 +2452,13 @@
         "afterVid": 60
       },
       "SE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SG": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -2340,6 +2508,13 @@
         "afterVid": 60
       },
       "SN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SO": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -2417,6 +2592,13 @@
         "afterVid": 60
       },
       "TG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TH": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -2522,6 +2704,13 @@
         "afterVid": 60
       },
       "UY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "UZ": {
         "from": 5,
         "every": 2,
         "every30": 1,
