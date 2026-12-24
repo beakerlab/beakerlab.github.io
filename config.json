@@ -1079,6 +1079,643 @@
   "adGeo": {
     "on": 1,
     "by": {
+      "AD": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AQ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AX": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "AZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BB": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BD": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BJ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BQ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BV": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "BZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CC": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CD": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CV": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CX": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "CY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "DE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "DJ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "DK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "DM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "DO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "DZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "EE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "EG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "EH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ER": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ES": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ET": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "FI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "FJ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "FK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "FM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "FO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GD": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GP": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GQ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "GY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "HK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "HM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "HN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "HR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "HT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "IM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "IN": {
         "from": 5,
         "every": 2,
@@ -1086,7 +1723,7 @@
         "sec": 60,
         "afterVid": 60
       },
-      "VN": {
+      "IO": {
         "from": 5,
         "every": 2,
         "every30": 1,
@@ -1107,7 +1744,889 @@
         "sec": 60,
         "afterVid": 60
       },
+      "IS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "JE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "JM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
       "JO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KP": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "KZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LB": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LC": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LV": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "LY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MC": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MD": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ME": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ML": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MP": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MQ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MV": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MX": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "MZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NC": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NP": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "NU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "OM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "PY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "RE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "RO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "RS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "RU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "RW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SB": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SC": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SD": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SH": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SJ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ST": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SV": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SX": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "SZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TC": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TD": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TJ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TL": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TO": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TR": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TV": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TW": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "TZ": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "UA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "UG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "UM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "UY": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VC": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VG": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VI": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VN": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "VU": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "WF": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "WS": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "XK": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "YE": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "YT": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ZA": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ZM": {
+        "from": 5,
+        "every": 2,
+        "every30": 1,
+        "sec": 60,
+        "afterVid": 60
+      },
+      "ZW": {
         "from": 5,
         "every": 2,
         "every30": 1,
