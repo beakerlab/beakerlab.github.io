@@ -2821,6 +2821,13 @@
         "every30": 1,
         "sec": 60,
         "afterVid": 60
+      },
+      "US": {
+        "from": 12,
+        "every": 4,
+        "every30": 3,
+        "sec": 180,
+        "afterVid": 180
       }
     }
   }
