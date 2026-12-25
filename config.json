@@ -27,7 +27,7 @@
   "interstitialFromLevel": 12,
   "interstitialEvery": 3,
   "interstitialEvery30": 2,
-  "interstitialMinSeconds": 60,
+  "interstitialMinSeconds": 180,
   "rewardedOffers": {
     "outOfMoves": 1,
     "doubleCoins": 1
