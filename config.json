@@ -2577,11 +2577,11 @@
         "afterVid": 180
       },
       "US": {
-        "from": 12,
-        "every": 4,
-        "every30": 3,
-        "sec": 180,
-        "afterVid": 180
+        "from": 8,
+        "every": 2,
+        "every30": 2,
+        "sec": 30,
+        "afterVid": 30
       },
       "UY": {
         "from": 12,
