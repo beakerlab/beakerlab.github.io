@@ -953,14 +953,14 @@
     "on": 1,
     "by": {
       "AD": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -974,105 +974,105 @@
         "afterVid": 60
       },
       "AG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AQ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AX": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "AZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BB": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1086,7 +1086,7 @@
         "afterVid": 60
       },
       "BE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1100,77 +1100,77 @@
         "afterVid": 60
       },
       "BG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BH": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BJ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BN": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BQ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1184,42 +1184,42 @@
         "afterVid": 60
       },
       "BV": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BY": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "BZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1233,7 +1233,7 @@
         "afterVid": 60
       },
       "CF": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1247,7 +1247,7 @@
         "afterVid": 60
       },
       "CH": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1261,14 +1261,14 @@
         "afterVid": 60
       },
       "CK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1282,91 +1282,91 @@
         "afterVid": 60
       },
       "CN": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CV": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CX": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CY": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "CZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "DE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "DJ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "DK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "DM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1387,14 +1387,14 @@
         "afterVid": 60
       },
       "EC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "EE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1415,105 +1415,105 @@
         "afterVid": 60
       },
       "ER": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ES": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ET": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "FI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "FJ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "FK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "FM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "FO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "FR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GB": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GD": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GF": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1527,21 +1527,21 @@
         "afterVid": 60
       },
       "GI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1555,126 +1555,126 @@
         "afterVid": 60
       },
       "GP": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GQ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "GY": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "HK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "HM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "HN": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "HR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "HT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "HU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ID": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "IE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "IL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "IM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1688,7 +1688,7 @@
         "afterVid": 60
       },
       "IO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1709,28 +1709,28 @@
         "afterVid": 60
       },
       "IS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "IT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "JE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "JM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1744,77 +1744,77 @@
         "afterVid": 60
       },
       "JP": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KH": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KN": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KP": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "KY": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1835,63 +1835,63 @@
         "afterVid": 60
       },
       "LB": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "LV": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1912,49 +1912,49 @@
         "afterVid": 60
       },
       "MC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MD": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ME": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MF": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MH": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -1982,21 +1982,21 @@
         "afterVid": 60
       },
       "MO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MP": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MQ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2010,35 +2010,35 @@
         "afterVid": 60
       },
       "MS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MV": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2052,42 +2052,42 @@
         "afterVid": 60
       },
       "MY": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "MZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NF": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2101,21 +2101,21 @@
         "afterVid": 60
       },
       "NI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2129,56 +2129,56 @@
         "afterVid": 60
       },
       "NR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "NZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "OM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PF": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2199,28 +2199,28 @@
         "afterVid": 60
       },
       "PL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PN": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2234,42 +2234,42 @@
         "afterVid": 60
       },
       "PT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "PY": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "QA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "RE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "RO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2283,84 +2283,84 @@
         "afterVid": 60
       },
       "RU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "RW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SB": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SD": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SH": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SJ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2374,7 +2374,7 @@
         "afterVid": 60
       },
       "SM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2388,42 +2388,42 @@
         "afterVid": 60
       },
       "SO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ST": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SV": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "SX": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2437,28 +2437,28 @@
         "afterVid": 60
       },
       "SZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TD": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TF": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2472,35 +2472,35 @@
         "afterVid": 60
       },
       "TH": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TJ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TL": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2514,42 +2514,42 @@
         "afterVid": 60
       },
       "TO": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TR": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TV": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "TZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2563,14 +2563,14 @@
         "afterVid": 60
       },
       "UG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "UM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2584,49 +2584,49 @@
         "afterVid": 30
       },
       "UY": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "UZ": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "VA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "VC": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "VE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "VG": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "VI": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
@@ -2640,63 +2640,63 @@
         "afterVid": 60
       },
       "VU": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "WF": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "WS": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "XK": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "YE": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "YT": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ZA": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ZM": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
         "afterVid": 180
       },
       "ZW": {
-        "from": 12,
+        "from": 5,
         "every": 4,
         "every30": 3,
         "sec": 180,
