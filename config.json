@@ -942,7 +942,7 @@
   "mapFirst": 1,
   "remind2At": 10,
   "updOn": 0,
-  "shSupBefore": 8,
+  "shSupBefore": 2,
   "homeStyle": 2,
   "homeBgMove": 1,
   "homeGrid": {
