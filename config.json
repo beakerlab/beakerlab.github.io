@@ -292,7 +292,7 @@
     "reward": 60,
     "max": 90
   },
-  "spinPop": 1,
+  "spinPop": 0,
   "rush": {
     "perCork": 8,
     "clean": 2,
