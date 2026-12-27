@@ -911,7 +911,7 @@
     "l10": 0
   },
   "spinFrom": 5,
-  "shSpinAfter": 6,
+  "shSpinAfter": 8,
   "dailyPick": 1,
   "rwiOn": 0,
   "rwWaitSec": 6,
