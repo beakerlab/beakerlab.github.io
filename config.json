@@ -392,14 +392,14 @@
     "rules": [
       {
         "id": "sh3",
-        "from": 26,
+        "from": 1,
         "to": 49,
         "kind": [
           "super"
         ],
         "spare": 0,
-        "add": -1,
-        "floor": -1
+        "add": 0,
+        "floor": 0
       },
       {
         "id": "sh4",
@@ -409,8 +409,8 @@
           "super"
         ],
         "spare": 0,
-        "add": -2,
-        "floor": -2
+        "add": -1,
+        "floor": -1
       },
       {
         "id": "sh5",
@@ -419,8 +419,8 @@
           "super"
         ],
         "spare": 0,
-        "add": -3,
-        "floor": -3
+        "add": -2,
+        "floor": -2
       },
       {
         "id": "e25s",
@@ -447,36 +447,16 @@
         "tuner": 0
       },
       {
-        "id": "h1",
+        "id": "h3v",
         "from": 26,
-        "to": 49,
         "kind": [
           "hard"
         ],
+        "every": 3,
+        "at": 0,
         "spare": 0,
         "add": -1,
         "floor": -1
-      },
-      {
-        "id": "h2",
-        "from": 50,
-        "to": 99,
-        "kind": [
-          "hard"
-        ],
-        "spare": 0,
-        "add": -2,
-        "floor": -2
-      },
-      {
-        "id": "h3",
-        "from": 100,
-        "kind": [
-          "hard"
-        ],
-        "spare": 0,
-        "add": -3,
-        "floor": -3
       },
       {
         "id": "glow13",
