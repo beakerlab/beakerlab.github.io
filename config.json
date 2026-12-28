@@ -2712,5 +2712,11 @@
   "railAfterWin": 0,
   "attAt": 3,
   "attBonus": 0,
-  "dsBeakerTip": 0
+  "dsBeakerTip": 0,
+  "dblPts": [
+    2,
+    3,
+    4,
+    7
+  ]
 }
