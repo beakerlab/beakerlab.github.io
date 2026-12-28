@@ -344,7 +344,7 @@
   "restartStart": 0,
   "restartEarn": 0,
   "winCardFrom": 1,
-  "dsFingerUntil": 3,
+  "dsFingerUntil": 1,
   "dsStirBtn": 4,
   "dsSolveBtn": 5,
   "dsHomeAfter": 0,
