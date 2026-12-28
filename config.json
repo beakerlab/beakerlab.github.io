@@ -288,7 +288,7 @@
     "gapMin": 3,
     "gapMax": 6,
     "early": 5,
-    "earlyBy": 19,
+    "earlyBy": 22,
     "reward": 60,
     "max": 90
   },
