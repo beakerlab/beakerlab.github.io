@@ -2708,5 +2708,6 @@
   "magicStir": 10,
   "adFix": {
     "vid": 0
-  }
+  },
+  "railAfterWin": 0
 }
