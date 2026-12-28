@@ -358,7 +358,7 @@
   "trickyPack": 0,
   "oomPack": 0,
   "movesBucks": 0,
-  "restartBucks": 0,
+  "restartBucks": 1,
   "restartDay": 0,
   "qvOn": 1,
   "restartHours": 4,
