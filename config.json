@@ -2710,5 +2710,6 @@
     "vid": 0
   },
   "railAfterWin": 0,
-  "attAt": 3
+  "attAt": 3,
+  "attBonus": 0
 }
