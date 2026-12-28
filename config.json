@@ -2720,5 +2720,6 @@
     7
   ],
   "dblFlat": 0,
-  "restartVid": 0
+  "restartVid": 0,
+  "homeAutoStart": 5
 }
