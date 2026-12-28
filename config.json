@@ -2709,5 +2709,6 @@
   "adFix": {
     "vid": 0
   },
-  "railAfterWin": 0
+  "railAfterWin": 0,
+  "attAt": 3
 }
