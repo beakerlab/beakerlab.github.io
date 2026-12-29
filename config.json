@@ -57,7 +57,7 @@
     "team": 50,
     "invite": 500,
     "video": 500,
-    "videosPerDay": 5,
+    "videosPerDay": 3,
     "welcome": 500
   },
   "login": {
