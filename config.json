@@ -41,7 +41,7 @@
   "coinCost": {
     "hint": 30,
     "undo": 20,
-    "moves": 500,
+    "moves": 1000,
     "fix": 60,
     "skip": 500,
     "streak": 150,
