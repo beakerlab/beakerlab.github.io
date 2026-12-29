@@ -2722,6 +2722,6 @@
   "dblFlat": 0,
   "restartVid": 0,
   "homeAutoStart": 5,
-  "shHomeFirst": 0,
+  "shHomeFirst": 1,
   "dblSlideMs": 1000
 }
