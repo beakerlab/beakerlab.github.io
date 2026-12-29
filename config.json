@@ -40,7 +40,7 @@
   "tryHours": 1,
   "coinCost": {
     "hint": 30,
-    "undo": 20,
+    "undo": 50,
     "moves": 1000,
     "fix": 60,
     "skip": 500,
