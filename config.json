@@ -2726,6 +2726,7 @@
   "shHomeFirst": 1,
   "dblSlideMs": 1000,
   "supplies": {
-    "restart": 500
+    "restart": 500,
+    "hint": 75
   }
 }
