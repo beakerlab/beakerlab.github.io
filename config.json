@@ -2730,5 +2730,6 @@
     "hint": 75,
     "undo": 50
   },
-  "mileBucks": 50
+  "mileBucks": 50,
+  "cashMoves": 1
 }
