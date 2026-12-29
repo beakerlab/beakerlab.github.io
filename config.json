@@ -46,7 +46,7 @@
     "skip": 500,
     "streak": 150,
     "beaker": 200,
-    "movesNext": 1000,
+    "movesNext": 1500,
     "restart": 500
   },
   "coinEarn": {
