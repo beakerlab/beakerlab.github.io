@@ -2729,5 +2729,6 @@
     "restart": 500,
     "hint": 75,
     "undo": 50
-  }
+  },
+  "mileBucks": 50
 }
