@@ -45,7 +45,7 @@
     "fix": 60,
     "skip": 500,
     "streak": 150,
-    "beaker": 200,
+    "beaker": 400,
     "movesNext": 1500,
     "restart": 500
   },
