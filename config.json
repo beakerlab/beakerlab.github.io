@@ -2727,6 +2727,7 @@
   "dblSlideMs": 1000,
   "supplies": {
     "restart": 500,
-    "hint": 75
+    "hint": 75,
+    "undo": 50
   }
 }
