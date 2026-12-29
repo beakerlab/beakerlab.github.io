@@ -57,7 +57,7 @@
     "invite": 500,
     "video": 100,
     "videosPerDay": 5,
-    "welcome": 300
+    "welcome": 100
   },
   "login": {
     "fromLevel": 1,
