@@ -62,7 +62,7 @@
   "login": {
     "fromLevel": 1,
     "remindHour": 18,
-    "day2": 250,
+    "day2": 100,
     "day1": 5,
     "day4": 20,
     "day6": 40
