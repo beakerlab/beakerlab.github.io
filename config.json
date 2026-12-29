@@ -39,7 +39,7 @@
   "hintsPerAd": 3,
   "tryHours": 1,
   "coinCost": {
-    "hint": 30,
+    "hint": 75,
     "undo": 50,
     "moves": 1000,
     "fix": 60,
