@@ -317,7 +317,7 @@
     "band": 5
   },
   "trialEventEvery": 1,
-  "trialFrom": 15,
+  "trialFrom": 14,
   "tutorial": {
     "forceUntil": 3,
     "tipsUntil": 3,
