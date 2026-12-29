@@ -2724,5 +2724,8 @@
   "restartVid": 0,
   "homeAutoStart": 5,
   "shHomeFirst": 1,
-  "dblSlideMs": 1000
+  "dblSlideMs": 1000,
+  "supplies": {
+    "restart": 500
+  }
 }
