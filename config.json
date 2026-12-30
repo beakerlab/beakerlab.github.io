@@ -2747,5 +2747,14 @@
   "magicWin": 10,
   "gold": {
     "on": 1
+  },
+  "cork": {
+    "on": 1,
+    "stirW": 10,
+    "solveW": 5,
+    "beakerW": 28,
+    "hintW": 28,
+    "bucksW": 29,
+    "packW": 0
   }
 }
