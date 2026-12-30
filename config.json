@@ -2734,5 +2734,6 @@
   "cashMoves": 1,
   "rainbow": {
     "pct": 12.5
-  }
+  },
+  "magicFrom": 26
 }
