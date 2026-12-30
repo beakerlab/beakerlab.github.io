@@ -2731,5 +2731,8 @@
     "undo": 50
   },
   "mileBucks": 50,
-  "cashMoves": 1
+  "cashMoves": 1,
+  "rainbow": {
+    "pct": 12.5
+  }
 }
