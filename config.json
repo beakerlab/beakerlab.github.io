@@ -2706,7 +2706,7 @@
       }
     }
   },
-  "magicStir": 10,
+  "magicStir": 5,
   "adFix": {
     "vid": 0
   },
