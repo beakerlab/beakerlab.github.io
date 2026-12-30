@@ -921,7 +921,7 @@
   },
   "spinFrom": 5,
   "shSpinAfter": 8,
-  "dailyPick": 1,
+  "dailyPick": 3,
   "rwiOn": 0,
   "rwWaitSec": 6,
   "welcomeSpin": 0,
