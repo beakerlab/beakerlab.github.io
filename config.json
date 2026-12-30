@@ -2735,5 +2735,6 @@
   "rainbow": {
     "pct": 12.5
   },
-  "magicFrom": 26
+  "magicFrom": 26,
+  "magicWin": 10
 }
