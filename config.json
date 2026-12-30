@@ -2744,5 +2744,8 @@
     "pct": 12.5
   },
   "magicFrom": 5,
-  "magicWin": 10
+  "magicWin": 10,
+  "gold": {
+    "on": 1
+  }
 }
