@@ -2756,5 +2756,8 @@
     "hintW": 28,
     "bucksW": 29,
     "packW": 0
+  },
+  "scratch": {
+    "free": 1
   }
 }
