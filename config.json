@@ -2714,7 +2714,7 @@
       }
     }
   },
-  "magicStir": 10,
+  "magicStir": 20,
   "adFix": {
     "vid": 0
   },
