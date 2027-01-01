@@ -2761,5 +2761,10 @@
     "free": 0
   },
   "magicStirLow": 20,
-  "noAdsText": 1
+  "noAdsText": 1,
+  "slideCfg": {
+    "scramble": 6,
+    "movesMult": 4,
+    "movesPad": 10
+  }
 }
