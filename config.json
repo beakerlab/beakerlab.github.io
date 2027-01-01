@@ -738,7 +738,7 @@
   },
   "burst": {
     "pay": 15,
-    "firstAt": 3
+    "firstAt": 7
   },
   "spin": {
     "n1": 5,
