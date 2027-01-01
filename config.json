@@ -2760,5 +2760,6 @@
   "scratch": {
     "free": 0
   },
-  "magicStirLow": 20
+  "magicStirLow": 20,
+  "noAdsText": 1
 }
