@@ -1,0 +1,31 @@
+{
+  "_note": "House ads for Beaker Lab and Leap of Faith. Apps read this about once an hour. ownPercent: share of all ads that are my own (0 = only when AdMob has none, 100 = every ad is mine). gamePercent: of my own ads, the share for my other games; the rest offer to remove ads. from / every / minSeconds / perDay: how often my ads may play, 0 = the game's normal ad timing. only_in: different numbers for one game.",
+  "on": 1,
+  "backup": 1,
+  "ownPercent": 0,
+  "gamePercent": 80,
+  "from": 0,
+  "every": 0,
+  "minSeconds": 0,
+  "perDay": 0,
+  "rewards": 1,
+  "seconds": 30,
+  "endSeconds": 5,
+  "stillSeconds": 20,
+  "games": {
+    "beaker": {
+      "on": 1,
+      "weight": 1,
+      "id": "6816478290"
+    },
+    "leap": {
+      "on": 1,
+      "weight": 1,
+      "id": "6855181442"
+    }
+  },
+  "only_in": {
+    "beaker": {},
+    "leap": {}
+  }
+}
