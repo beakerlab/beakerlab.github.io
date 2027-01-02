@@ -1691,10 +1691,10 @@
         "afterVid": 0
       },
       "IN": {
-        "from": 12,
-        "every": 2,
-        "every30": 2,
-        "sec": 30,
+        "from": 3,
+        "every": 1,
+        "every30": 1,
+        "sec": 0,
         "afterVid": 0
       },
       "IO": {
